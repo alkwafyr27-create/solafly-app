@@ -1,0 +1,8 @@
+{
+  "name": "سولفلي - Sawlefli",
+  "description": "تطبيق أسئلة وتحديات للمخطوبين والمتزوجين والأصدقاء باللهجات العربية، مجاني ويعمل بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
